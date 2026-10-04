@@ -36,7 +36,7 @@ struct Kelime: Codable, Hashable {
 
 enum Veri {
     static let sureler: [Sure] = {
-        guard let url = Bundle.main.url(forResource: "sureler", withExtension: "json"),
+        guard let url = Bundle(for: Kayit.self).url(forResource: "sureler", withExtension: "json"),
               let data = try? Data(contentsOf: url),
               let s = try? JSONDecoder().decode([Sure].self, from: data) else { return [] }
         return s

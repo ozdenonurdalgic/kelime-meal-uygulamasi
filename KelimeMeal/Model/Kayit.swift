@@ -33,7 +33,10 @@ final class Kayit {
     /// gün (yyyy-MM-dd) -> sûre no -> saniye
     private(set) var sureler: [String: [String: Double]] = [:]
 
-    @ObservationIgnored private let d = UserDefaults.standard
+    /// Tek başına uygulamada standart ayarlar; Bağ'ın içinde diğer modüllerle karışmasın diye ayrı dosya.
+    static let depo = UserDefaults(suiteName: Bundle.main.bundleIdentifier == "com.ozden.kelimemeal" ? nil : "bag.meal")!
+
+    @ObservationIgnored private let d = Kayit.depo
 
     private init() {
         if let r = d.dictionary(forKey: "renkler") as? [String: String] {

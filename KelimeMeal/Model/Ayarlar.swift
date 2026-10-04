@@ -148,7 +148,7 @@ enum ArapcaFont: String, CaseIterable, Identifiable {
 
     static func kaydet() {
         for f in allCases {
-            guard let d = f.dosya, let url = Bundle.main.url(forResource: d, withExtension: "ttf") else { continue }
+            guard let d = f.dosya, let url = Bundle(for: Kayit.self).url(forResource: d, withExtension: "ttf") else { continue }
             CTFontManagerRegisterFontsForURL(url as CFURL, .process, nil)
         }
     }
@@ -195,6 +195,6 @@ private struct TemaArkaPlani: ViewModifier {
 
 /// Her sûrede en son bakılan ayet.
 enum Konum {
-    static func ayet(_ sure: Int) -> Int { UserDefaults.standard.integer(forKey: "konum.\(sure)") }
-    static func kaydet(_ sure: Int, _ ayet: Int) { UserDefaults.standard.set(ayet, forKey: "konum.\(sure)") }
+    static func ayet(_ sure: Int) -> Int { Kayit.depo.integer(forKey: "konum.\(sure)") }
+    static func kaydet(_ sure: Int, _ ayet: Int) { Kayit.depo.set(ayet, forKey: "konum.\(sure)") }
 }
