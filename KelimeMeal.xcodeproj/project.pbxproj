@@ -1,0 +1,401 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0093E5B24BDCFEE4D1165F39 /* AyarlarGorunum.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEEDB8A81F737333CBBD49F2 /* AyarlarGorunum.swift */; };
+		03D1E066D9D47BDB51D8A741 /* Kayit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A4743D6590B59FAFDB3114E /* Kayit.swift */; };
+		154180C66DD2DA220C014CC9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F67E1EB0F535A20EEAF8908D /* Assets.xcassets */; };
+		27F2E9B1B370D7025E9BE370 /* Veri.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1009CE42DA8DF5A2590BB89 /* Veri.swift */; };
+		2B90AE61FE47449B369371A7 /* KelimeMealApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61417F709BA7D0BC8344CDA3 /* KelimeMealApp.swift */; };
+		4F42E4153AD21474FF32EDFB /* SureOkuma.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3C95503099E3530C6A9B4EA /* SureOkuma.swift */; };
+		5CF1B086A1991D26D2C9C263 /* KelimeSutunu.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDBF578E194490D2D19395D9 /* KelimeSutunu.swift */; };
+		63076048BC70463351055EE9 /* amiri_quran.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 550A4BF4106CA0AE8E630618 /* amiri_quran.ttf */; };
+		8EC5EE62DB2199C19F7EF0F5 /* AkisDuzeni.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04392E751038293A8EB63B7E /* AkisDuzeni.swift */; };
+		B7A27FB3C392B8018D358394 /* hafs.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E46E36597D62DB76CAFA71DF /* hafs.ttf */; };
+		CA2E2514D5DCC9E3B56D500F /* IstatistikGorunum.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79643EC2EAE26E649C598B37 /* IstatistikGorunum.swift */; };
+		CC1A9F1E8F8FB245B1E7D5FB /* SurelerGorunum.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF22B35A32DD96CD10BFE302 /* SurelerGorunum.swift */; };
+		D3AEFF0367B77F74047B583C /* sureler.json in Resources */ = {isa = PBXBuildFile; fileRef = 5CF0BCD295AB3F830C732D2B /* sureler.json */; };
+		E065F92784F6B84AD59EB208 /* Ayarlar.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8460D702FCAB8FBA9680FC3 /* Ayarlar.swift */; };
+		EC322B395A1F880159A66A9F /* scheherazade.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 35B0D99F9095C1DBD79482FB /* scheherazade.ttf */; };
+		EF3C44EF8D3C5A6A23599325 /* noto_naskh.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7CA7FD77CEDFCE06A85BB3F5 /* noto_naskh.ttf */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		04392E751038293A8EB63B7E /* AkisDuzeni.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AkisDuzeni.swift; sourceTree = "<group>"; };
+		35B0D99F9095C1DBD79482FB /* scheherazade.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = scheherazade.ttf; sourceTree = "<group>"; };
+		4A4743D6590B59FAFDB3114E /* Kayit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Kayit.swift; sourceTree = "<group>"; };
+		550A4BF4106CA0AE8E630618 /* amiri_quran.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = amiri_quran.ttf; sourceTree = "<group>"; };
+		5CF0BCD295AB3F830C732D2B /* sureler.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = sureler.json; sourceTree = "<group>"; };
+		61417F709BA7D0BC8344CDA3 /* KelimeMealApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KelimeMealApp.swift; sourceTree = "<group>"; };
+		79643EC2EAE26E649C598B37 /* IstatistikGorunum.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IstatistikGorunum.swift; sourceTree = "<group>"; };
+		7CA7FD77CEDFCE06A85BB3F5 /* noto_naskh.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = noto_naskh.ttf; sourceTree = "<group>"; };
+		B1009CE42DA8DF5A2590BB89 /* Veri.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Veri.swift; sourceTree = "<group>"; };
+		BDBF578E194490D2D19395D9 /* KelimeSutunu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KelimeSutunu.swift; sourceTree = "<group>"; };
+		BF22B35A32DD96CD10BFE302 /* SurelerGorunum.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SurelerGorunum.swift; sourceTree = "<group>"; };
+		D63AB8F38B8B20E5AAB3D725 /* KelimeMeal.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = KelimeMeal.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E46E36597D62DB76CAFA71DF /* hafs.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = hafs.ttf; sourceTree = "<group>"; };
+		F3C95503099E3530C6A9B4EA /* SureOkuma.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SureOkuma.swift; sourceTree = "<group>"; };
+		F67E1EB0F535A20EEAF8908D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F8460D702FCAB8FBA9680FC3 /* Ayarlar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ayarlar.swift; sourceTree = "<group>"; };
+		FEEDB8A81F737333CBBD49F2 /* AyarlarGorunum.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AyarlarGorunum.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		140A44D9E7463D4427633CF5 /* Veri */ = {
+			isa = PBXGroup;
+			children = (
+				5CF0BCD295AB3F830C732D2B /* sureler.json */,
+			);
+			path = Veri;
+			sourceTree = "<group>";
+		};
+		2F0E984CA66F1A29DED24B0B /* Fontlar */ = {
+			isa = PBXGroup;
+			children = (
+				550A4BF4106CA0AE8E630618 /* amiri_quran.ttf */,
+				E46E36597D62DB76CAFA71DF /* hafs.ttf */,
+				7CA7FD77CEDFCE06A85BB3F5 /* noto_naskh.ttf */,
+				35B0D99F9095C1DBD79482FB /* scheherazade.ttf */,
+			);
+			path = Fontlar;
+			sourceTree = "<group>";
+		};
+		39EE1131C4E1FFBBC3F12B91 /* KelimeMeal */ = {
+			isa = PBXGroup;
+			children = (
+				F67E1EB0F535A20EEAF8908D /* Assets.xcassets */,
+				61417F709BA7D0BC8344CDA3 /* KelimeMealApp.swift */,
+				2F0E984CA66F1A29DED24B0B /* Fontlar */,
+				4869EF916308A9BB4C00DF3F /* Gorunum */,
+				CDF70F8C2B6E26975F5F0BE4 /* Model */,
+				140A44D9E7463D4427633CF5 /* Veri */,
+			);
+			path = KelimeMeal;
+			sourceTree = "<group>";
+		};
+		4869EF916308A9BB4C00DF3F /* Gorunum */ = {
+			isa = PBXGroup;
+			children = (
+				04392E751038293A8EB63B7E /* AkisDuzeni.swift */,
+				FEEDB8A81F737333CBBD49F2 /* AyarlarGorunum.swift */,
+				79643EC2EAE26E649C598B37 /* IstatistikGorunum.swift */,
+				BDBF578E194490D2D19395D9 /* KelimeSutunu.swift */,
+				BF22B35A32DD96CD10BFE302 /* SurelerGorunum.swift */,
+				F3C95503099E3530C6A9B4EA /* SureOkuma.swift */,
+			);
+			path = Gorunum;
+			sourceTree = "<group>";
+		};
+		68B72F5C64E92667C91CD2C6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D63AB8F38B8B20E5AAB3D725 /* KelimeMeal.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6F78E06DA7D122F244C375E4 = {
+			isa = PBXGroup;
+			children = (
+				39EE1131C4E1FFBBC3F12B91 /* KelimeMeal */,
+				68B72F5C64E92667C91CD2C6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CDF70F8C2B6E26975F5F0BE4 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				F8460D702FCAB8FBA9680FC3 /* Ayarlar.swift */,
+				4A4743D6590B59FAFDB3114E /* Kayit.swift */,
+				B1009CE42DA8DF5A2590BB89 /* Veri.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000DCDE61030482443A90527 /* KelimeMeal */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 25227B01F2633DB71CD5AE9B /* Build configuration list for PBXNativeTarget "KelimeMeal" */;
+			buildPhases = (
+				722012AC8ACC5C6C0DF72BAC /* Sources */,
+				3E77BB65706141FB05EC2776 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KelimeMeal;
+			packageProductDependencies = (
+			);
+			productName = KelimeMeal;
+			productReference = D63AB8F38B8B20E5AAB3D725 /* KelimeMeal.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E16E9839480A8A71564C154B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					000DCDE61030482443A90527 = {
+						DevelopmentTeam = VS255B42JB;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = F53AEDA2D2B67B203D14E75E /* Build configuration list for PBXProject "KelimeMeal" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 6F78E06DA7D122F244C375E4;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 68B72F5C64E92667C91CD2C6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000DCDE61030482443A90527 /* KelimeMeal */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3E77BB65706141FB05EC2776 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				154180C66DD2DA220C014CC9 /* Assets.xcassets in Resources */,
+				63076048BC70463351055EE9 /* amiri_quran.ttf in Resources */,
+				B7A27FB3C392B8018D358394 /* hafs.ttf in Resources */,
+				EF3C44EF8D3C5A6A23599325 /* noto_naskh.ttf in Resources */,
+				EC322B395A1F880159A66A9F /* scheherazade.ttf in Resources */,
+				D3AEFF0367B77F74047B583C /* sureler.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		722012AC8ACC5C6C0DF72BAC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8EC5EE62DB2199C19F7EF0F5 /* AkisDuzeni.swift in Sources */,
+				E065F92784F6B84AD59EB208 /* Ayarlar.swift in Sources */,
+				0093E5B24BDCFEE4D1165F39 /* AyarlarGorunum.swift in Sources */,
+				CA2E2514D5DCC9E3B56D500F /* IstatistikGorunum.swift in Sources */,
+				03D1E066D9D47BDB51D8A741 /* Kayit.swift in Sources */,
+				2B90AE61FE47449B369371A7 /* KelimeMealApp.swift in Sources */,
+				5CF1B086A1991D26D2C9C263 /* KelimeSutunu.swift in Sources */,
+				4F42E4153AD21474FF32EDFB /* SureOkuma.swift in Sources */,
+				CC1A9F1E8F8FB245B1E7D5FB /* SurelerGorunum.swift in Sources */,
+				27F2E9B1B370D7025E9BE370 /* Veri.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2B5B658A4D78F0A873BFED6A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = VS255B42JB;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		C8BC0238AC73E7624120CDA0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Kelime Meal";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ozden.kelimemeal;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		E65ACC9828AADD6CD956E6FA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Kelime Meal";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ozden.kelimemeal;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		F88C4BBBD556E387AAB41659 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = VS255B42JB;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		25227B01F2633DB71CD5AE9B /* Build configuration list for PBXNativeTarget "KelimeMeal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E65ACC9828AADD6CD956E6FA /* Debug */,
+				C8BC0238AC73E7624120CDA0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F53AEDA2D2B67B203D14E75E /* Build configuration list for PBXProject "KelimeMeal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2B5B658A4D78F0A873BFED6A /* Debug */,
+				F88C4BBBD556E387AAB41659 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E16E9839480A8A71564C154B /* Project object */;
+}
